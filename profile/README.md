@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/clierp/.github/main/profile/assets/logo-horizontal-inverse.svg">
+  <img alt="clierp" src="https://raw.githubusercontent.com/clierp/.github/main/profile/assets/logo-horizontal.svg">
+</picture>
+
 # `clierp` — CLI-First & Agent-First ERP Software Factory
 
 Fábrica de software modular y *single-tenant* diseñada para desplegar micro-aplicaciones empresariales composables con contratos ejecutables en runtime, transacciones ACID y autorización **RBAC + ABAC** unificada para humanos, CLI y agentes IA.
